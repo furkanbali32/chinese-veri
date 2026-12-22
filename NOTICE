@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
 
 Bu depo, "Hanzi Defteri · 字迹" adlı Çince öğrenme uygulamasının içine
-giren ve BULAŞICI (share-alike) lisans taşıyan üç veri dosyasını
+giren ve BULAŞICI (share-alike) lisans taşıyan veri dosyalarını
 yayınlar. Amacı tek: o lisansların "türetilmiş hâli erişilebilir olsun"
 şartını karşılamak.
 
@@ -69,6 +69,27 @@ veri/en.js  —  CC BY-SA 4.0 (+ kısmen LGPL 3.0)
   İngilizce'ye alındı; yaptığımız iş okunuşa göre doğru anlamı seçmek,
   sözlükbilim notlarını ("variant of…", "bound form…") elemek ve
   kısaltmak. Yani türev eser, yeni eser değil.
+
+
+────────────────────────────────────────────────────────────────────────
+veri/ru/  —  CC BY-SA 4.0
+────────────────────────────────────────────────────────────────────────
+
+  Ne:        anlam.js — HSK 1–2 kelimelerinin Rusça anlamı.
+             cumle.js — 1.160 örnek cümlenin Rusçası (anahtar Çince cümle).
+  Lisans:    CC BY-SA 4.0  ·  licenses/CC-BY-SA-4.0.txt
+             https://creativecommons.org/licenses/by-sa/4.0/
+
+  Kaynaklar:
+  · OpenRussian — vurgu işaretleri ve yazım denetimi · CC BY-SA 4.0
+    https://github.com/Badestrand/russian-dictionary
+  · 大БКРС — karşılıkların yazımında başvuru; serbest kullanım
+    https://bkrs.info/p47
+  · Tatoeba katkıcıları — Çince cümlelerin bir kısmı · CC BY 2.0
+    https://tatoeba.org  ·  licenses/CC-BY-2.0.txt
+
+  Değişiklik (2026-12-22): Rusça metin uygulama için yazıldı; vurgu
+  işaretleri OpenRussian'dan makineyle, küçük bir kısmı elle kondu.
 
 
 ────────────────────────────────────────────────────────────────────────

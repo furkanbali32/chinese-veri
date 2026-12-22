@@ -1,7 +1,7 @@
 # chinese-veri
 
-"Hanzi Defteri · 字迹" uygulamasının **bulaşıcı lisanslı üç veri
-dosyası**. Bu depo bir kütüphane değil; tek işi Arphic Public License,
+"Hanzi Defteri · 字迹" uygulamasının **bulaşıcı lisanslı veri
+dosyaları**. Bu depo bir kütüphane değil; tek işi Arphic Public License,
 CC BY-SA 4.0 ve CC BY-NC-SA 3.0'ın *"türetilmiş hâli erişilebilir olsun"* şartını
 karşılamak.
 
@@ -12,6 +12,8 @@ lisans metinleri: [licenses/](licenses/)
 |---|---|---|
 | `veri/strokes.js` | 1.187 karakterin vuruş verisi (SVG yolları + medians) | Arphic Public License |
 | `veri/en.js` | 6.116 kelimenin İngilizce anlamı | CC BY-SA 4.0 (+ 582 kayıt LGPL 3.0) |
+| `veri/ru/anlam.js` | HSK 1–2 kelimelerinin Rusça anlamı | CC BY-SA 4.0 |
+| `veri/ru/cumle.js` | 1.160 örnek cümlenin Rusçası | CC BY-SA 4.0 |
 | `veri/grammar.js` | 311 gramer kalıbı (HSK 1-4), 3.662 örnek cümle | CC BY-NC-SA 3.0 — **ticari kullanım yok** |
 
 ---
@@ -63,6 +65,13 @@ Yapılan değişiklikler:
 
 Anlamlar İngilizce'den İngilizce'ye alındı; çeviri yapılmadı.
 
+### `veri/ru/` — 2026-12-22
+
+Rusça karşılıklar ve cümle çevirileri uygulama için yazıldı. Vurgu
+işaretleri OpenRussian'dan (`Badestrand/russian-dictionary`, CC BY-SA 4.0)
+makineyle kondu, küçük bir kısmı elle. `cumle.js`in anahtarı olan Çince
+cümlelerin bir kısmı Tatoeba'dan (CC BY 2.0) seçildi. Ayrıntı [NOTICE](NOTICE).
+
 ### `veri/grammar.js` — 2026-07-18 / 2026-07-20, atıf 2026-09-16
 
 Üstkaynak: **AllSet Learning Chinese Grammar Wiki**
@@ -83,8 +92,8 @@ taşıyor (ör. 都 → dū); düzeltilmedi.
 
 
 Serbestsiniz — lisansların koşullarına uyduğunuz sürece. `strokes.js`
-için Arphic PL, `en.js` için CC BY-SA 4.0, `grammar.js` için CC BY-NC-SA 3.0
-geçerli; üçü de türetilmiş hâlin aynı lisansla erişilebilir kalmasını
+için Arphic PL, `en.js` ve `ru/` için CC BY-SA 4.0, `grammar.js` için
+CC BY-NC-SA 3.0 geçerli; hepsi türetilmiş hâlin aynı lisansla erişilebilir kalmasını
 istiyor. `grammar.js` **ticari amaçla kullanılamaz** — AllSet Learning'e
 göre reklamdan gelir getiren site ve uygulamalar da buna dahil.
 
