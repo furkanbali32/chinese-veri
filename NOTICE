@@ -73,7 +73,7 @@ veri/en.js  —  CC BY-SA 4.0 (+ kısmen LGPL 3.0)
 
 
 ────────────────────────────────────────────────────────────────────────
-veri/ru/  —  CC BY-SA 4.0
+veri/ru/ ve paket/ru/  —  CC BY-SA 4.0
 ────────────────────────────────────────────────────────────────────────
 
   Ne:        anlam.js — 27.921 kelimenin Rusça anlamı.
@@ -81,6 +81,7 @@ veri/ru/  —  CC BY-SA 4.0
              kalip.js — 17.886 konuşma kalıbının Rusçası.
              parca.js — 1.093 karakter parçasının Rusça adı.
              kok.js   — arama için Rusça çekim biçimleri ve görünüş çiftleri.
+             paket/ru/ — aynı verinin uygulamanın indirdiği parçaları.
   Lisans:    CC BY-SA 4.0  ·  licenses/CC-BY-SA-4.0.txt
              https://creativecommons.org/licenses/by-sa/4.0/
 

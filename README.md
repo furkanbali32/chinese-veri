@@ -17,6 +17,7 @@ lisans metinleri: [licenses/](licenses/)
 | `veri/ru/kalip.js` | 17.886 konuşma kalıbının Rusçası | CC BY-SA 4.0 |
 | `veri/ru/parca.js` | 1.093 karakter parçasının Rusça adı | CC BY-SA 4.0 |
 | `veri/ru/kok.js` | arama için Rusça çekim biçimleri | CC BY-SA 4.0 |
+| `paket/ru/*.txt` | aynı Rusça sözlüğün uygulamanın indirdiği parçaları; ad, içeriğin SHA-256 özeti. ⚠ Eskisi silinmez: güncellenmemiş uygulama onu ister | CC BY-SA 4.0 |
 | `veri/grammar.js` | 311 gramer kalıbı (HSK 1-4), 3.662 örnek cümle; uygulamada artık yok | CC BY-NC-SA 3.0 — **ticari kullanım yok** |
 
 ---
