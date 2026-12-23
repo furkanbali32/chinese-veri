@@ -33,10 +33,10 @@
  * metindeki Çince karakterlerin temizlenmesi · 6.116 kelimeye alt
  * kümeleme. Anlamlar İngilizce'den İngilizce'ye alındı, çeviri yapılmadı.
  * Değişiklik notu (2026-09-24): HSK 2025'te listeye giren kelimeler ve
- * birden çok okunuşlu hanziler (1038 kayıt) kaynaktan DEĞİL,
+ * birden çok okunuşlu hanziler (1033 kayıt) kaynaktan DEĞİL,
  * bu depoda elle yazıldı (`scripts/hsk/en2025.json`, docs/93) — o satırlar
  * CC-CEDICT'ten türetilmedi.
- * Değişiklik notu (2026-09-27): 2119 kaydın İngilizcesi
+ * Değişiklik notu (2026-09-27): 2124 kaydın İngilizcesi
  * sözlükbilimci incelemesiyle elle düzeltildi — ana anlamın önüne geçmiş
  * soyadı/yer adı/tarihî ad, yanlış öne çıkmış anlam, kesik ya da çöp gloss
  * (`scripts/anlam-derinlik/en-duzeltme.json`, docs/99). O satırlar da
