@@ -13,7 +13,7 @@ lisans metinleri: [licenses/](licenses/)
 | `veri/strokes.js` | 4.279 karakterin vuruş verisi (SVG yolları + medians) | Arphic Public License |
 | `veri/en.js` | 25.637 kelimenin İngilizce anlamı | CC BY-SA 4.0 (bir kısmı LGPL 3.0) |
 | `veri/ru/anlam.js` | 31.197 kelimenin Rusça anlamı | CC BY-SA 4.0 |
-| `veri/ru/cumle.js` | 33.174 örnek cümlenin Rusçası | CC BY-SA 4.0 |
+| `veri/ru/cumle.js` | 33.176 örnek cümlenin Rusçası | CC BY-SA 4.0 |
 | `veri/ru/kalip.js` | 17.886 konuşma kalıbının Rusçası | CC BY-SA 4.0 |
 | `veri/ru/parca.js` | 1.093 karakter parçasının Rusça adı | CC BY-SA 4.0 |
 | `veri/ru/not.js` | 1.029 satır Çince dil bilgisi notunun Rusçası | CC BY-SA 4.0 |
