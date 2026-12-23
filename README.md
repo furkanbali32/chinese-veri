@@ -1,6 +1,6 @@
 # chinese-veri
 
-"Hanzi Defteri · 字迹" uygulamasının **bulaşıcı lisanslı veri
+"Lian · 字迹" uygulamasının (eski adı Hanzi Defteri) **bulaşıcı lisanslı veri
 dosyaları**. Bu depo bir kütüphane değil; tek işi Arphic Public License,
 CC BY-SA 4.0 ve CC BY-NC-SA 3.0'ın *"türetilmiş hâli erişilebilir olsun"* şartını
 karşılamak.
@@ -10,8 +10,8 @@ lisans metinleri: [licenses/](licenses/)
 
 | dosya | ne | lisans |
 |---|---|---|
-| `veri/strokes.js` | 1.187 karakterin vuruş verisi (SVG yolları + medians) | Arphic Public License |
-| `veri/en.js` | 22.361 kelimenin İngilizce anlamı | CC BY-SA 4.0 (bir kısmı LGPL 3.0) |
+| `veri/strokes.js` | 4.279 karakterin vuruş verisi (SVG yolları + medians) | Arphic Public License |
+| `veri/en.js` | 25.637 kelimenin İngilizce anlamı | CC BY-SA 4.0 (bir kısmı LGPL 3.0) |
 | `veri/ru/anlam.js` | 27.921 kelimenin Rusça anlamı | CC BY-SA 4.0 |
 | `veri/ru/cumle.js` | 29.986 örnek cümlenin Rusçası | CC BY-SA 4.0 |
 | `veri/ru/kalip.js` | 17.886 konuşma kalıbının Rusçası | CC BY-SA 4.0 |
@@ -27,7 +27,7 @@ lisans metinleri: [licenses/](licenses/)
 > *"You must insert a prominent notice in each modified file stating how
 > and when you changed that file."*
 
-### `veri/strokes.js` — 2026-09-04
+### `veri/strokes.js` — 2026-09-04, son güncelleme 2026-12-23
 
 Üstkaynak: Arphic PL KaitiM GB / AR PL UKai TrueType fontları
 (Copyright © 1999 Arphic Technology Co., Ltd.), `skishore/makemeahanzi`
@@ -39,22 +39,24 @@ Yapılan değişiklikler:
    biçimi, tek bir JavaScript nesne sabitine (`export const HWDATA`)
    dönüştürüldü. Veri içeriği (yol dizgeleri ve median dizileri)
    değiştirilmedi.
-2. **Alt kümeleme.** Yalnız HSK 3.0 (2021) resmî listesinde geçen 1.187
-   karakter tutuldu; kalan karakterler çıkarıldı.
-3. **Alan seçimi.** Her karakterden yalnız `strokes` ve `medians`
-   alanları alındı.
+2. **Alt kümeleme.** Yalnız uygulamanın sözlüğünde geçen karakterler
+   tutuldu: ilk yayında 1.187, 2026-12-23'te 4.279.
+3. **Alan seçimi ve ekleme.** `graphics.txt`ten `strokes` ve `medians`
+   alındı; `radStrokes` (radikalin vuruşları) `chanind/hanzi-writer-data`dan
+   eklendi, o da makemeahanzi türevidir.
 
 Glif çizimlerine, koordinatlara veya vuruş sırasına **hiçbir müdahale
 yapılmadı** — dönüşüm biçimsel ve seçicidir.
 
-⚠ Kaynak tespiti bayt bayt doğrulanmadı; ayrıntı [NOTICE](NOTICE)'te.
+Karşılaştırıldı (2026-12-23): 4.279 karakterin `strokes` ve `medians`
+alanları `graphics.txt` ile birebir aynı.
 
 ### `veri/en.js` — 2026-09-04, son güncelleme 2026-12-23
 
 Üstkaynak: CC-CEDICT (MDBG), `drkameleon/complete-hsk-vocabulary`
 derlemesi üzerinden; ve tek karakterlerin bir kısmında
 `skishore/makemeahanzi` `dictionary.txt` (Unihan + CJKlib türevi).
-Bu iki kaynaktan bugün 3.612 kayıt var; kalan 18.749 kayıt elle yazıldı.
+Bu iki kaynaktan bugün 3.612 kayıt var; kalan 22.025 kayıt elle yazıldı.
 
 Yapılan değişiklikler:
 
@@ -67,7 +69,7 @@ Yapılan değişiklikler:
    olarak birleştirildi, İngilizce metnin içindeki Çince karakterler
    temizlendi.
 4. **Alt kümeleme.** Yalnız uygulamanın sözlüğündeki kelimeler.
-5. **Elle yazım** (2026-09-24 → 2026-12-23). 16.630 kayıt (çoğu sözlüğe
+5. **Elle yazım** (2026-09-24 → 2026-12-23). 19.906 kayıt (çoğu sözlüğe
    sonradan giren kelimeler) kaynaktan alınmadı, elle yazıldı; 2.119 kayıt da
    incelemede elle düzeltildi.
 

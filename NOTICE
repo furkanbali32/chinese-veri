@@ -1,7 +1,7 @@
 ÜÇÜNCÜ TARAF KAYNAKLAR VE LİSANSLAR
 ════════════════════════════════════════════════════════════════════════
 
-Bu depo, "Hanzi Defteri · 字迹" adlı Çince öğrenme uygulamasının içine
+Bu depo, "Lian · 字迹" (eski adı Hanzi Defteri) adlı Çince öğrenme uygulamasının içine
 giren ve BULAŞICI (share-alike) lisans taşıyan veri dosyalarını
 yayınlar. Amacı tek: o lisansların "türetilmiş hâli erişilebilir olsun"
 şartını karşılamak.
@@ -18,7 +18,7 @@ those sections when you distribute them as separate works."
 veri/strokes.js  —  ARPHIC PUBLIC LICENSE
 ────────────────────────────────────────────────────────────────────────
 
-  Ne:        1.187 Çince karakterin vuruş verisi — vuruş başına bir SVG
+  Ne:        4.279 Çince karakterin vuruş verisi — vuruş başına bir SVG
              yol dizgesi ve bir "median" (orta çizgi) nokta dizisi.
   Kaynak:    skishore/makemeahanzi  ·  graphics.txt
              https://github.com/skishore/makemeahanzi
@@ -27,13 +27,10 @@ veri/strokes.js  —  ARPHIC PUBLIC LICENSE
   Lisans:    Arphic Public License  ·  licenses/ARPHICPL.TXT
              (§1 gereği DEĞİŞTİRİLMEDEN taşınıyor)
 
-  ⚠ KAYNAK TESPİTİ BİÇİM EŞLEŞMESİNE DAYANIYOR. Dosyanın şeması
-  (karakter → {strokes[], medians[]}, 900 birimlik tuval) makemeahanzi
-  `graphics.txt` biçimiyle birebir. Ancak elimizdeki klonda
-  `graphics.txt` bulunmadığı için bayt bayt doğrulama YAPILMADI. Bunu
-  kesin bir tespit değil, güçlü bir tespit olarak yazıyoruz; Arphic PL
-  koşullarına uymak da bu belirsizliğin güvenli tarafında durmak
-  demek.
+  Karşılaştırıldı (2026-12-23): `strokes` ve `medians` alanları
+  `graphics.txt` ile 4.279/4.279 birebir aynı. `radStrokes` alanı
+  chanind/hanzi-writer-data'dan (o da makemeahanzi türevi).
+  https://github.com/chanind/hanzi-writer-data
 
   APL §2(a) — NASIL VE NE ZAMAN DEĞİŞTİRİLDİ: aşağıda, README.md.
 
@@ -42,12 +39,12 @@ veri/strokes.js  —  ARPHIC PUBLIC LICENSE
 veri/en.js  —  CC BY-SA 4.0 (+ kısmen LGPL 3.0)
 ────────────────────────────────────────────────────────────────────────
 
-  Ne:        22.361 Çince kelimenin İngilizce anlamı.
+  Ne:        25.637 Çince kelimenin İngilizce anlamı.
   Lisans:    CC BY-SA 4.0  ·  licenses/CC-BY-SA-4.0.txt
              https://creativecommons.org/licenses/by-sa/4.0/
 
   ⚠ DOSYA İKİ KAYNAĞI VE ELLE YAZIMI KARIŞTIRIYOR ve bunu gizlemiyoruz.
-  18.749 kayıt elle yazıldı ya da elle düzeltildi; kalan 3.612 kayıt:
+  22.025 kayıt elle yazıldı ya da elle düzeltildi; kalan 3.612 kayıt:
 
   · Büyük çoğunluğu CC-CEDICT'ten geliyor
     (drkameleon/complete-hsk-vocabulary derlemesi üzerinden; o deponun
