@@ -75,21 +75,25 @@ veri/en.js  —  CC BY-SA 4.0 (+ kısmen LGPL 3.0)
 veri/ru/  —  CC BY-SA 4.0
 ────────────────────────────────────────────────────────────────────────
 
-  Ne:        anlam.js — HSK 1–3 kelimelerinin Rusça anlamı.
-             cumle.js — 2.064 örnek cümlenin Rusçası (anahtar Çince cümle).
+  Ne:        anlam.js — 27.921 kelimenin Rusça anlamı.
+             cumle.js — 29.986 örnek cümlenin Rusçası (anahtar Çince cümle).
+             kalip.js — 17.886 konuşma kalıbının Rusçası.
+             parca.js — 1.093 karakter parçasının Rusça adı.
+             kok.js   — arama için Rusça çekim biçimleri ve görünüş çiftleri.
   Lisans:    CC BY-SA 4.0  ·  licenses/CC-BY-SA-4.0.txt
              https://creativecommons.org/licenses/by-sa/4.0/
 
   Kaynaklar:
-  · OpenRussian — vurgu işaretleri ve yazım denetimi · CC BY-SA 4.0
+  · OpenRussian — vurgu işaretleri, yazım denetimi, çekim biçimleri · CC BY-SA 4.0
     https://github.com/Badestrand/russian-dictionary
   · 大БКРС — karşılıkların yazımında başvuru; serbest kullanım
     https://bkrs.info/p47
   · Tatoeba katkıcıları — Çince cümlelerin bir kısmı · CC BY 2.0
     https://tatoeba.org  ·  licenses/CC-BY-2.0.txt
 
-  Değişiklik (2026-12-22): Rusça metin uygulama için yazıldı; vurgu
-  işaretleri OpenRussian'dan makineyle, küçük bir kısmı elle kondu.
+  Değişiklik (2026-12-23): Rusça metin uygulama için yazıldı; vurgu
+  işaretleri OpenRussian'dan makineyle, küçük bir kısmı elle kondu;
+  çekim tabloları yalnız sözlükte geçen sözcüklere indirildi.
 
 
 ────────────────────────────────────────────────────────────────────────

@@ -12,8 +12,11 @@ lisans metinleri: [licenses/](licenses/)
 |---|---|---|
 | `veri/strokes.js` | 1.187 karakterin vuruş verisi (SVG yolları + medians) | Arphic Public License |
 | `veri/en.js` | 6.116 kelimenin İngilizce anlamı | CC BY-SA 4.0 (+ 582 kayıt LGPL 3.0) |
-| `veri/ru/anlam.js` | HSK 1–3 kelimelerinin Rusça anlamı | CC BY-SA 4.0 |
-| `veri/ru/cumle.js` | 2.064 örnek cümlenin Rusçası | CC BY-SA 4.0 |
+| `veri/ru/anlam.js` | 27.921 kelimenin Rusça anlamı | CC BY-SA 4.0 |
+| `veri/ru/cumle.js` | 29.986 örnek cümlenin Rusçası | CC BY-SA 4.0 |
+| `veri/ru/kalip.js` | 17.886 konuşma kalıbının Rusçası | CC BY-SA 4.0 |
+| `veri/ru/parca.js` | 1.093 karakter parçasının Rusça adı | CC BY-SA 4.0 |
+| `veri/ru/kok.js` | arama için Rusça çekim biçimleri | CC BY-SA 4.0 |
 | `veri/grammar.js` | 311 gramer kalıbı (HSK 1-4), 3.662 örnek cümle | CC BY-NC-SA 3.0 — **ticari kullanım yok** |
 
 ---
@@ -65,11 +68,12 @@ Yapılan değişiklikler:
 
 Anlamlar İngilizce'den İngilizce'ye alındı; çeviri yapılmadı.
 
-### `veri/ru/` — 2026-12-22
+### `veri/ru/` — 2026-12-23
 
 Rusça karşılıklar ve cümle çevirileri uygulama için yazıldı. Vurgu
 işaretleri OpenRussian'dan (`Badestrand/russian-dictionary`, CC BY-SA 4.0)
-makineyle kondu, küçük bir kısmı elle. `cumle.js`in anahtarı olan Çince
+makineyle kondu, küçük bir kısmı elle. `kok.js`in çekim biçimleri de oradan
+derlendi. `cumle.js`in anahtarı olan Çince
 cümlelerin bir kısmı Tatoeba'dan (CC BY 2.0) seçildi. Ayrıntı [NOTICE](NOTICE).
 
 ### `veri/grammar.js` — 2026-07-18 / 2026-07-20, atıf 2026-09-16
