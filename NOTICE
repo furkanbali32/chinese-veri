@@ -42,20 +42,21 @@ veri/strokes.js  —  ARPHIC PUBLIC LICENSE
 veri/en.js  —  CC BY-SA 4.0 (+ kısmen LGPL 3.0)
 ────────────────────────────────────────────────────────────────────────
 
-  Ne:        6.116 Çince kelimenin İngilizce anlamı.
+  Ne:        22.361 Çince kelimenin İngilizce anlamı.
   Lisans:    CC BY-SA 4.0  ·  licenses/CC-BY-SA-4.0.txt
              https://creativecommons.org/licenses/by-sa/4.0/
 
-  ⚠ DOSYA İKİ KAYNAK KARIŞTIRIYOR ve bunu gizlemiyoruz:
+  ⚠ DOSYA İKİ KAYNAĞI VE ELLE YAZIMI KARIŞTIRIYOR ve bunu gizlemiyoruz.
+  18.749 kayıt elle yazıldı ya da elle düzeltildi; kalan 3.612 kayıt:
 
-  · Kayıtların büyük çoğunluğu CC-CEDICT'ten geliyor
+  · Büyük çoğunluğu CC-CEDICT'ten geliyor
     (drkameleon/complete-hsk-vocabulary derlemesi üzerinden; o deponun
     kendi MIT lisansı derlemesini kapsıyor, altındaki CC-CEDICT
     verisini değil).
     CC-CEDICT  ·  https://www.mdbg.net/chinese/dictionary?page=cc-cedict
     Lisans: CC BY-SA 4.0
 
-  · 582 tek karakterlik kayıt makemeahanzi `dictionary.txt`ten geldi
+  · Tek karakterlerin bir kısmı makemeahanzi `dictionary.txt`ten geldi
     (Unihan + CJKlib türevi).
     Lisans: LGPL 3.0  ·  licenses/LGPL-3.0-ve-Unihan.txt
     Kaynak notu: licenses/makemeahanzi-COPYING.txt
@@ -65,7 +66,7 @@ veri/en.js  —  CC BY-SA 4.0 (+ kısmen LGPL 3.0)
   hâli isteyen olursa üreteç ana depoda (`scripts/en-dizini.mjs`) ve
   hangi kaydın hangi kaynaktan geldiği oradan yeniden üretilebilir.
 
-  ⚠ ÇEVİRİ DEĞİL, SEÇİM VE SADELEŞTİRME. Anlamlar İngilizce'den
+  ⚠ ÇEVİRİ DEĞİL, SEÇİM VE SADELEŞTİRME. Kaynaktan gelen anlamlar İngilizce'den
   İngilizce'ye alındı; yaptığımız iş okunuşa göre doğru anlamı seçmek,
   sözlükbilim notlarını ("variant of…", "bound form…") elemek ve
   kısaltmak. Yani türev eser, yeni eser değil.
@@ -109,11 +110,13 @@ veri/grammar.js  —  CC BY-NC-SA 3.0  ·  TİCARİ KULLANIM YOK
   Lisans:    CC BY-NC-SA 3.0  ·  licenses/CC-BY-NC-SA-3.0.txt
              https://creativecommons.org/licenses/by-nc-sa/3.0/
 
+  Bu veri 2026-11-29'da uygulamadan çıktı; dosya, daha önce dağıtılan
+  sürümler için burada duruyor.
+
   Değişiklikler: alan seçimi; her kayda elle yazılmış Türkçe başlık
   (`tr`), `id` ve HSK 3.0 seviyesi (`lv`) eklendi. Ayrıntı README'de.
 
   ⚠ NC. AllSet Learning'in telif sayfasına göre reklamla herhangi bir
   gelir elde eden site veya uygulama da bu içeriği bu lisansla
-  kullanamaz. Uygulama ticari olmayan biçimde dağıtılıyor; para
-  kazanmaya açılırsa bu dosya uygulamadan önce çıkarılır.
+  kullanamaz.
 

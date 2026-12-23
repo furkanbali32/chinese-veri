@@ -11,13 +11,13 @@ lisans metinleri: [licenses/](licenses/)
 | dosya | ne | lisans |
 |---|---|---|
 | `veri/strokes.js` | 1.187 karakterin vuruş verisi (SVG yolları + medians) | Arphic Public License |
-| `veri/en.js` | 6.116 kelimenin İngilizce anlamı | CC BY-SA 4.0 (+ 582 kayıt LGPL 3.0) |
+| `veri/en.js` | 22.361 kelimenin İngilizce anlamı | CC BY-SA 4.0 (bir kısmı LGPL 3.0) |
 | `veri/ru/anlam.js` | 27.921 kelimenin Rusça anlamı | CC BY-SA 4.0 |
 | `veri/ru/cumle.js` | 29.986 örnek cümlenin Rusçası | CC BY-SA 4.0 |
 | `veri/ru/kalip.js` | 17.886 konuşma kalıbının Rusçası | CC BY-SA 4.0 |
 | `veri/ru/parca.js` | 1.093 karakter parçasının Rusça adı | CC BY-SA 4.0 |
 | `veri/ru/kok.js` | arama için Rusça çekim biçimleri | CC BY-SA 4.0 |
-| `veri/grammar.js` | 311 gramer kalıbı (HSK 1-4), 3.662 örnek cümle | CC BY-NC-SA 3.0 — **ticari kullanım yok** |
+| `veri/grammar.js` | 311 gramer kalıbı (HSK 1-4), 3.662 örnek cümle; uygulamada artık yok | CC BY-NC-SA 3.0 — **ticari kullanım yok** |
 
 ---
 
@@ -48,11 +48,12 @@ yapılmadı** — dönüşüm biçimsel ve seçicidir.
 
 ⚠ Kaynak tespiti bayt bayt doğrulanmadı; ayrıntı [NOTICE](NOTICE)'te.
 
-### `veri/en.js` — 2026-09-04
+### `veri/en.js` — 2026-09-04, son güncelleme 2026-12-23
 
 Üstkaynak: CC-CEDICT (MDBG), `drkameleon/complete-hsk-vocabulary`
-derlemesi üzerinden; ve 582 tek karakterlik kayıtta
+derlemesi üzerinden; ve tek karakterlerin bir kısmında
 `skishore/makemeahanzi` `dictionary.txt` (Unihan + CJKlib türevi).
+Bu iki kaynaktan bugün 3.612 kayıt var; kalan 18.749 kayıt elle yazıldı.
 
 Yapılan değişiklikler:
 
@@ -64,9 +65,12 @@ Yapılan değişiklikler:
 3. **Kısaltma ve biçimlendirme.** Karşılıklar kısaltıldı, ayraç `;`
    olarak birleştirildi, İngilizce metnin içindeki Çince karakterler
    temizlendi.
-4. **Alt kümeleme.** Yalnız uygulamanın sözlüğündeki 6.116 kelime.
+4. **Alt kümeleme.** Yalnız uygulamanın sözlüğündeki kelimeler.
+5. **Elle yazım** (2026-09-24 → 2026-12-23). 16.630 kayıt (çoğu sözlüğe
+   sonradan giren kelimeler) kaynaktan alınmadı, elle yazıldı; 2.119 kayıt da
+   incelemede elle düzeltildi.
 
-Anlamlar İngilizce'den İngilizce'ye alındı; çeviri yapılmadı.
+Kaynaktan gelen anlamlar İngilizce'den İngilizce'ye alındı; çeviri yapılmadı.
 
 ### `veri/ru/` — 2026-12-23
 
@@ -77,6 +81,9 @@ derlendi. `cumle.js`in anahtarı olan Çince
 cümlelerin bir kısmı Tatoeba'dan (CC BY 2.0) seçildi. Ayrıntı [NOTICE](NOTICE).
 
 ### `veri/grammar.js` — 2026-07-18 / 2026-07-20, atıf 2026-09-16
+
+Bu veri 2026-11-29'da uygulamadan çıktı; dosya, daha önce dağıtılan
+sürümler için burada duruyor.
 
 Üstkaynak: **AllSet Learning Chinese Grammar Wiki**
 (https://resources.allsetlearning.com/chinese/grammar/), © 2011-2026
