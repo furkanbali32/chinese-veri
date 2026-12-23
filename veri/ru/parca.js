@@ -1,5 +1,4 @@
-/* ÜRETİLMİŞ, elle düzenlenmez: scripts/rusca/dizin.mjs. Vurgu işaretleri OpenRussian'dan (CC BY-SA 4.0), NOTICE §2b.
-   ⚠ `import` edilmez: tek tüketicisi src/core/dil, orada tembel `require` ile (data/en.js ile aynı gerekçe). */
+/* ÜRETİLMİŞ, elle düzenlenmez: scripts/rusca/dizin.mjs. Vurgu işaretleri OpenRussian'dan (CC BY-SA 4.0), NOTICE §2b. */
 const RU={
 "⺀":"две то́чки",
 "⺈":"ве́рхняя часть",
