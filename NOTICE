@@ -18,7 +18,7 @@ those sections when you distribute them as separate works."
 veri/strokes.js  —  ARPHIC PUBLIC LICENSE
 ────────────────────────────────────────────────────────────────────────
 
-  Ne:        4.279 Çince karakterin vuruş verisi — vuruş başına bir SVG
+  Ne:        4.448 Çince karakterin vuruş verisi — vuruş başına bir SVG
              yol dizgesi ve bir "median" (orta çizgi) nokta dizisi.
   Kaynak:    skishore/makemeahanzi  ·  graphics.txt
              https://github.com/skishore/makemeahanzi
@@ -27,8 +27,8 @@ veri/strokes.js  —  ARPHIC PUBLIC LICENSE
   Lisans:    Arphic Public License  ·  licenses/ARPHICPL.TXT
              (§1 gereği DEĞİŞTİRİLMEDEN taşınıyor)
 
-  Karşılaştırıldı (2026-12-23): `strokes` ve `medians` alanları
-  `graphics.txt` ile 4.279/4.279 birebir aynı. `radStrokes` alanı
+  Karşılaştırıldı (2026-12-25): `strokes` ve `medians` alanları
+  `graphics.txt` ile 4.448/4.448 birebir aynı. `radStrokes` alanı
   chanind/hanzi-writer-data'dan (o da makemeahanzi türevi).
   https://github.com/chanind/hanzi-writer-data
 
@@ -39,12 +39,12 @@ veri/strokes.js  —  ARPHIC PUBLIC LICENSE
 veri/en.js  —  CC BY-SA 4.0 (+ kısmen LGPL 3.0)
 ────────────────────────────────────────────────────────────────────────
 
-  Ne:        25.637 Çince kelimenin İngilizce anlamı.
+  Ne:        32.034 Çince kelimenin İngilizce anlamı.
   Lisans:    CC BY-SA 4.0  ·  licenses/CC-BY-SA-4.0.txt
              https://creativecommons.org/licenses/by-sa/4.0/
 
   ⚠ DOSYA İKİ KAYNAĞI VE ELLE YAZIMI KARIŞTIRIYOR ve bunu gizlemiyoruz.
-  22.025 kayıt elle yazıldı ya da elle düzeltildi; kalan 3.612 kayıt:
+  28.422 kayıt elle yazıldı ya da elle düzeltildi; kalan 3.612 kayıt:
 
   · Büyük çoğunluğu CC-CEDICT'ten geliyor
     (drkameleon/complete-hsk-vocabulary derlemesi üzerinden; o deponun
@@ -73,9 +73,9 @@ veri/en.js  —  CC BY-SA 4.0 (+ kısmen LGPL 3.0)
 veri/ru/ ve paket/ru/  —  CC BY-SA 4.0
 ────────────────────────────────────────────────────────────────────────
 
-  Ne:        anlam.js — 31.197 kelimenin Rusça anlamı.
-             cumle.js — 33.174 örnek cümlenin Rusçası (anahtar Çince cümle).
-             kalip.js — 17.886 konuşma kalıbının Rusçası.
+  Ne:        anlam.js — 37.594 kelimenin Rusça anlamı.
+             cumle.js — 44.646 örnek cümlenin Rusçası (anahtar Çince cümle).
+             kalip.js — 19.692 konuşma kalıbının Rusçası.
              parca.js — 1.093 karakter parçasının Rusça adı.
              not.js   — 1.029 satır Çince dil bilgisi notunun Rusçası.
              kok.js   — arama için Rusça çekim biçimleri ve görünüş çiftleri.
@@ -91,7 +91,7 @@ veri/ru/ ve paket/ru/  —  CC BY-SA 4.0
   · Tatoeba katkıcıları — Çince cümlelerin bir kısmı · CC BY 2.0
     https://tatoeba.org  ·  licenses/CC-BY-2.0.txt
 
-  Değişiklik (2026-12-23): Rusça metin uygulama için yazıldı; vurgu
+  Değişiklik (2026-12-25): Rusça metin uygulama için yazıldı; vurgu
   işaretleri OpenRussian'dan makineyle, küçük bir kısmı elle kondu;
   çekim tabloları yalnız sözlükte geçen sözcüklere indirildi.
 

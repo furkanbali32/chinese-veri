@@ -10,11 +10,11 @@ lisans metinleri: [licenses/](licenses/)
 
 | dosya | ne | lisans |
 |---|---|---|
-| `veri/strokes.js` | 4.279 karakterin vuruş verisi (SVG yolları + medians) | Arphic Public License |
-| `veri/en.js` | 25.637 kelimenin İngilizce anlamı | CC BY-SA 4.0 (bir kısmı LGPL 3.0) |
-| `veri/ru/anlam.js` | 31.197 kelimenin Rusça anlamı | CC BY-SA 4.0 |
-| `veri/ru/cumle.js` | 33.176 örnek cümlenin Rusçası | CC BY-SA 4.0 |
-| `veri/ru/kalip.js` | 17.886 konuşma kalıbının Rusçası | CC BY-SA 4.0 |
+| `veri/strokes.js` | 4.448 karakterin vuruş verisi (SVG yolları + medians) | Arphic Public License |
+| `veri/en.js` | 32.034 kelimenin İngilizce anlamı | CC BY-SA 4.0 (bir kısmı LGPL 3.0) |
+| `veri/ru/anlam.js` | 37.594 kelimenin Rusça anlamı | CC BY-SA 4.0 |
+| `veri/ru/cumle.js` | 44.646 örnek cümlenin Rusçası | CC BY-SA 4.0 |
+| `veri/ru/kalip.js` | 19.692 konuşma kalıbının Rusçası | CC BY-SA 4.0 |
 | `veri/ru/parca.js` | 1.093 karakter parçasının Rusça adı | CC BY-SA 4.0 |
 | `veri/ru/not.js` | 1.029 satır Çince dil bilgisi notunun Rusçası | CC BY-SA 4.0 |
 | `veri/ru/kok.js` | arama için Rusça çekim biçimleri | CC BY-SA 4.0 |
@@ -28,7 +28,7 @@ lisans metinleri: [licenses/](licenses/)
 > *"You must insert a prominent notice in each modified file stating how
 > and when you changed that file."*
 
-### `veri/strokes.js` — 2026-09-04, son güncelleme 2026-12-23
+### `veri/strokes.js` — 2026-09-04, son güncelleme 2026-12-25
 
 Üstkaynak: Arphic PL KaitiM GB / AR PL UKai TrueType fontları
 (Copyright © 1999 Arphic Technology Co., Ltd.), `skishore/makemeahanzi`
@@ -41,7 +41,7 @@ Yapılan değişiklikler:
    dönüştürüldü. Veri içeriği (yol dizgeleri ve median dizileri)
    değiştirilmedi.
 2. **Alt kümeleme.** Yalnız uygulamanın sözlüğünde geçen karakterler
-   tutuldu: ilk yayında 1.187, 2026-12-23'te 4.279.
+   tutuldu: ilk yayında 1.187, 2026-12-25'te 4.448.
 3. **Alan seçimi ve ekleme.** `graphics.txt`ten `strokes` ve `medians`
    alındı; `radStrokes` (radikalin vuruşları) `chanind/hanzi-writer-data`dan
    eklendi, o da makemeahanzi türevidir.
@@ -49,15 +49,15 @@ Yapılan değişiklikler:
 Glif çizimlerine, koordinatlara veya vuruş sırasına **hiçbir müdahale
 yapılmadı** — dönüşüm biçimsel ve seçicidir.
 
-Karşılaştırıldı (2026-12-23): 4.279 karakterin `strokes` ve `medians`
+Karşılaştırıldı (2026-12-25): 4.448 karakterin `strokes` ve `medians`
 alanları `graphics.txt` ile birebir aynı.
 
-### `veri/en.js` — 2026-09-04, son güncelleme 2026-12-23
+### `veri/en.js` — 2026-09-04, son güncelleme 2026-12-25
 
 Üstkaynak: CC-CEDICT (MDBG), `drkameleon/complete-hsk-vocabulary`
 derlemesi üzerinden; ve tek karakterlerin bir kısmında
 `skishore/makemeahanzi` `dictionary.txt` (Unihan + CJKlib türevi).
-Bu iki kaynaktan bugün 3.612 kayıt var; kalan 22.025 kayıt elle yazıldı.
+Bu iki kaynaktan bugün 3.612 kayıt var; kalan 28.422 kayıt elle yazıldı.
 
 Yapılan değişiklikler:
 
@@ -70,13 +70,13 @@ Yapılan değişiklikler:
    olarak birleştirildi, İngilizce metnin içindeki Çince karakterler
    temizlendi.
 4. **Alt kümeleme.** Yalnız uygulamanın sözlüğündeki kelimeler.
-5. **Elle yazım** (2026-09-24 → 2026-12-23). 19.906 kayıt (çoğu sözlüğe
+5. **Elle yazım** (2026-09-24 → 2026-12-25). 26.303 kayıt (çoğu sözlüğe
    sonradan giren kelimeler) kaynaktan alınmadı, elle yazıldı; 2.119 kayıt da
    incelemede elle düzeltildi.
 
 Kaynaktan gelen anlamlar İngilizce'den İngilizce'ye alındı; çeviri yapılmadı.
 
-### `veri/ru/` — 2026-12-23
+### `veri/ru/` — 2026-12-25
 
 Rusça karşılıklar ve cümle çevirileri uygulama için yazıldı. Vurgu
 işaretleri OpenRussian'dan (`Badestrand/russian-dictionary`, CC BY-SA 4.0)
