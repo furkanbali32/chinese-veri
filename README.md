@@ -11,9 +11,9 @@ lisans metinleri: [licenses/](licenses/)
 | dosya | ne | lisans |
 |---|---|---|
 | `veri/strokes.js` | 4.454 karakterin vuruş verisi (SVG yolları + medians) | Arphic Public License |
-| `veri/en.js` | 32.862 kelimenin İngilizce anlamı | CC BY-SA 4.0 (bir kısmı LGPL 3.0) |
-| `veri/ru/anlam.js` | 38.422 kelimenin Rusça anlamı | CC BY-SA 4.0 |
-| `veri/ru/cumle.js` | 45.468 örnek cümlenin Rusçası | CC BY-SA 4.0 |
+| `veri/en.js` | 32.950 kelimenin İngilizce anlamı | CC BY-SA 4.0 (bir kısmı LGPL 3.0) |
+| `veri/ru/anlam.js` | 38.510 kelimenin Rusça anlamı | CC BY-SA 4.0 |
+| `veri/ru/cumle.js` | 45.564 örnek cümlenin Rusçası | CC BY-SA 4.0 |
 | `veri/ru/kalip.js` | 25.395 konuşma kalıbının Rusçası | CC BY-SA 4.0 |
 | `veri/ru/parca.js` | 1.093 karakter parçasının Rusça adı | CC BY-SA 4.0 |
 | `veri/ru/not.js` | 1.029 satır Çince dil bilgisi notunun Rusçası | CC BY-SA 4.0 |
@@ -57,7 +57,7 @@ alanları `graphics.txt` ile birebir aynı.
 Üstkaynak: CC-CEDICT (MDBG), `drkameleon/complete-hsk-vocabulary`
 derlemesi üzerinden; ve tek karakterlerin bir kısmında
 `skishore/makemeahanzi` `dictionary.txt` (Unihan + CJKlib türevi).
-Bu iki kaynaktan bugün 3.612 kayıt var; kalan 29.250 kayıt elle yazıldı.
+Bu iki kaynaktan bugün 3.570 kayıt var; kalan 29.380 kayıt elle yazıldı.
 
 Yapılan değişiklikler:
 
@@ -70,8 +70,8 @@ Yapılan değişiklikler:
    olarak birleştirildi, İngilizce metnin içindeki Çince karakterler
    temizlendi.
 4. **Alt kümeleme.** Yalnız uygulamanın sözlüğündeki kelimeler.
-5. **Elle yazım** (2026-09-24 → 2026-12-26). 27.131 kayıt (çoğu sözlüğe
-   sonradan giren kelimeler) kaynaktan alınmadı, elle yazıldı; 2.119 kayıt da
+5. **Elle yazım** (2026-09-24 → 2026-12-26). 27.210 kayıt (çoğu sözlüğe
+   sonradan giren kelimeler) kaynaktan alınmadı, elle yazıldı; 2.170 kayıt da
    incelemede elle düzeltildi.
 
 Kaynaktan gelen anlamlar İngilizce'den İngilizce'ye alındı; çeviri yapılmadı.

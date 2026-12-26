@@ -39,12 +39,12 @@ veri/strokes.js  —  ARPHIC PUBLIC LICENSE
 veri/en.js  —  CC BY-SA 4.0 (+ kısmen LGPL 3.0)
 ────────────────────────────────────────────────────────────────────────
 
-  Ne:        32.862 Çince kelimenin İngilizce anlamı.
+  Ne:        32.950 Çince kelimenin İngilizce anlamı.
   Lisans:    CC BY-SA 4.0  ·  licenses/CC-BY-SA-4.0.txt
              https://creativecommons.org/licenses/by-sa/4.0/
 
   ⚠ DOSYA İKİ KAYNAĞI VE ELLE YAZIMI KARIŞTIRIYOR ve bunu gizlemiyoruz.
-  29.250 kayıt elle yazıldı ya da elle düzeltildi; kalan 3.612 kayıt:
+  29.380 kayıt elle yazıldı ya da elle düzeltildi; kalan 3.570 kayıt:
 
   · Büyük çoğunluğu CC-CEDICT'ten geliyor
     (drkameleon/complete-hsk-vocabulary derlemesi üzerinden; o deponun
@@ -73,8 +73,8 @@ veri/en.js  —  CC BY-SA 4.0 (+ kısmen LGPL 3.0)
 veri/ru/ ve paket/ru/  —  CC BY-SA 4.0
 ────────────────────────────────────────────────────────────────────────
 
-  Ne:        anlam.js — 38.422 kelimenin Rusça anlamı.
-             cumle.js — 45.468 örnek cümlenin Rusçası (anahtar Çince cümle).
+  Ne:        anlam.js — 38.510 kelimenin Rusça anlamı.
+             cumle.js — 45.564 örnek cümlenin Rusçası (anahtar Çince cümle).
              kalip.js — 25.395 konuşma kalıbının Rusçası.
              parca.js — 1.093 karakter parçasının Rusça adı.
              not.js   — 1.029 satır Çince dil bilgisi notunun Rusçası.
