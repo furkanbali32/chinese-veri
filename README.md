@@ -41,7 +41,7 @@ Yapılan değişiklikler:
    dönüştürüldü. Veri içeriği (yol dizgeleri ve median dizileri)
    değiştirilmedi.
 2. **Alt kümeleme.** Yalnız uygulamanın sözlüğünde geçen karakterler
-   tutuldu: ilk yayında 1.187, 2026-12-26'te 4.454.
+   tutuldu: ilk yayında 1.187, 2026-12-26'da 4.454.
 3. **Alan seçimi ve ekleme.** `graphics.txt`ten `strokes` ve `medians`
    alındı; `radStrokes` (radikalin vuruşları) `chanind/hanzi-writer-data`dan
    eklendi, o da makemeahanzi türevidir.
