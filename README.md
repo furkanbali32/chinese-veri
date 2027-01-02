@@ -1,6 +1,6 @@
 # chinese-veri
 
-"Lian · 字迹" uygulamasının (eski adı Hanzi Defteri) **bulaşıcı lisanslı veri
+"[Lian · 字迹](https://play.google.com/store/apps/details?id=com.balicik.lian)" uygulamasının (eski adı Hanzi Defteri) **bulaşıcı lisanslı veri
 dosyaları**. Bu depo bir kütüphane değil; tek işi Arphic Public License,
 CC BY-SA 4.0 ve CC BY-NC-SA 3.0'ın *"türetilmiş hâli erişilebilir olsun"* şartını
 karşılamak.
@@ -116,7 +116,9 @@ Yapılan değişiklikler:
 ⚠ Pinyin alanı kaynaktan olduğu gibi geldi ve bilinen okunuş hataları
 taşıyor (ör. 都 → dū); düzeltilmedi.
 
+---
 
+## Bu dosyaları kullanmak isteyenler
 
 Serbestsiniz — lisansların koşullarına uyduğunuz sürece. `strokes.js`
 için Arphic PL, `en.js` ve `ru/` için CC BY-SA 4.0, `grammar.js` için
